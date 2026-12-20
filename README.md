@@ -51,8 +51,8 @@ ISTQB-certified SDET with hands-on experience building test automation framework
 
 - **1st Runner-Up** — Microsoft & TechnoBrain Test Automation Hackathon (Aug 2024)
 - **Employee Innovation Award** — Youbloom, for automating 85% of manual regression cases
-- Led UAT across **44+ GL accounts** in a regulated banking environment — **100% sprint pass rate**
-- Built a **25-test Python/pytest WebSocket automation suite** for a banking chatbot integration
+- Led sprint UAT for a banking reconciliation platform in a regulated environment — **100% sprint pass rate**
+- Built a **Python/pytest WebSocket automation suite** for a banking AI chatbot integration
 
 ---
 
