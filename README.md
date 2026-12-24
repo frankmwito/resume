@@ -65,5 +65,5 @@ ISTQB-certified SDET with hands-on experience building test automation framework
 ---
 
 <p align="center">
-  <i>Last updated: July 2026</i>
+  <i>Last updated: December 2026</i>
 </p>
